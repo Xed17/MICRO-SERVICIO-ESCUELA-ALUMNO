@@ -1,0 +1,16 @@
+C:\Users\USER\Documents\ciclo-v\dad\quarkus01\src\main\java\pe\edu\upeu\dtos\AlumnoRequest.java
+C:\Users\USER\Documents\ciclo-v\dad\quarkus01\src\main\java\pe\edu\upeu\dtos\AlumnoResponse.java
+C:\Users\USER\Documents\ciclo-v\dad\quarkus01\src\main\java\pe\edu\upeu\dtos\EscuelaRequest.java
+C:\Users\USER\Documents\ciclo-v\dad\quarkus01\src\main\java\pe\edu\upeu\dtos\EscuelaResponse.java
+C:\Users\USER\Documents\ciclo-v\dad\quarkus01\src\main\java\pe\edu\upeu\entities\AlumnoEntity.java
+C:\Users\USER\Documents\ciclo-v\dad\quarkus01\src\main\java\pe\edu\upeu\entities\EscuelaEntity.java
+C:\Users\USER\Documents\ciclo-v\dad\quarkus01\src\main\java\pe\edu\upeu\errors\AlumnoNotFoundException.java
+C:\Users\USER\Documents\ciclo-v\dad\quarkus01\src\main\java\pe\edu\upeu\errors\EscuelaNotFoundException.java
+C:\Users\USER\Documents\ciclo-v\dad\quarkus01\src\main\java\pe\edu\upeu\mappers\AlumnoMapper.java
+C:\Users\USER\Documents\ciclo-v\dad\quarkus01\src\main\java\pe\edu\upeu\mappers\EscuelaMapper.java
+C:\Users\USER\Documents\ciclo-v\dad\quarkus01\src\main\java\pe\edu\upeu\repositories\AlumnoRepository.java
+C:\Users\USER\Documents\ciclo-v\dad\quarkus01\src\main\java\pe\edu\upeu\repositories\EscuelaRepository.java
+C:\Users\USER\Documents\ciclo-v\dad\quarkus01\src\main\java\pe\edu\upeu\resources\AlumnoResource.java
+C:\Users\USER\Documents\ciclo-v\dad\quarkus01\src\main\java\pe\edu\upeu\resources\EscuelaResource.java
+C:\Users\USER\Documents\ciclo-v\dad\quarkus01\src\main\java\pe\edu\upeu\services\AlumnoService.java
+C:\Users\USER\Documents\ciclo-v\dad\quarkus01\src\main\java\pe\edu\upeu\services\EscuelaService.java

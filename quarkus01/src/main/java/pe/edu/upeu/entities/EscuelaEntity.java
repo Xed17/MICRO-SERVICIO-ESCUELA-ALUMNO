@@ -1,0 +1,27 @@
+package pe.edu.upeu.entities;
+
+import jakarta.persistence.*;
+import java.util.List;
+
+@Entity
+@Table(name = "escuela")
+public class EscuelaEntity {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
+    @Column(name = "nombre", length = 20, nullable = false)
+    private String nombre;
+
+    @OneToMany(mappedBy = "escuela", cascade = CascadeType.ALL, fetch = FetchType.LAZY)
+    private List<AlumnoEntity> alumnos;
+
+    // Getters y Setters
+    public Long getId() { return id; }
+    public void setId(Long id) { this.id = id; }
+    public String getNombre() { return nombre; }
+    public void setNombre(String nombre) { this.nombre = nombre; }
+    public List<AlumnoEntity> getAlumnos() { return alumnos; }
+    public void setAlumnos(List<AlumnoEntity> alumnos) { this.alumnos = alumnos; }
+}
